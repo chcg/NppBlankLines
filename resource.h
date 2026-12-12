@@ -1,0 +1,3 @@
+#define IDD_SETTINGS 101
+#define IDC_LINES 1001
+#define IDC_HINT 1002

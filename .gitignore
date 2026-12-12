@@ -1,0 +1,8 @@
+/headers/
+/Install.ps1
+*.res
+*.dll
+*.lib
+*.pdb
+*.zip
+__pycache__/
