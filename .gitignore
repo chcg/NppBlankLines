@@ -1,4 +1,5 @@
 /headers/
+/dist/
 /Install.ps1
 *.res
 *.dll
